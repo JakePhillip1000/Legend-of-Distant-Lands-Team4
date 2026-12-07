@@ -2477,7 +2477,7 @@ MonoBehaviour:
   m_IsGlobal: 1
   priority: 0
   blendDistance: 0
-  weight: 1
+  weight: 0.92
   sharedProfile: {fileID: 11400000, guid: bb7c633ff17d1b941bba4ee03aed1183, type: 2}
 --- !u!1001 &1194898719
 PrefabInstance:
