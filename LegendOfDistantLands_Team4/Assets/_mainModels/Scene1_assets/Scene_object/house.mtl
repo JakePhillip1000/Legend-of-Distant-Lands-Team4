@@ -1,0 +1,56 @@
+# Blender 5.3.0 MTL File: 'Farm.blend'
+# www.blender.org
+
+newmtl Brick
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd D:/blender/VR_with_Frence/Scene_1/Texture/House/Brick_BaseColor_1001.png
+map_Ns D:/blender/VR_with_Frence/Scene_1/Texture/House/Brick_Roughness_1001.png
+map_Bump -bm 1.000000 D:/blender/VR_with_Frence/Scene_1/Texture/House/Brick_Normal_1001.png
+
+newmtl Glass
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd D:/blender/VR_with_Frence/Scene_1/Texture/House/Glass_BaseColor_1001.png
+map_Ns D:/blender/VR_with_Frence/Scene_1/Texture/House/Glass_Roughness_1001.png
+map_Bump -bm 1.000000 D:/blender/VR_with_Frence/Scene_1/Texture/House/Glass_Normal_1001.png
+
+newmtl Roof
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd D:/blender/VR_with_Frence/Scene_1/Texture/House/Roof_BaseColor_1001.png
+map_Ns D:/blender/VR_with_Frence/Scene_1/Texture/House/Roof_Roughness_1001.png
+map_Bump -bm 1.000000 D:/blender/VR_with_Frence/Scene_1/Texture/House/Roof_Normal_1001.png
+
+newmtl leaf
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd D:/blender/VR_with_Frence/Scene_1/Texture/Leaf/Leaf.jpg
+map_d D:/blender/VR_with_Frence/Scene_1/Texture/Leaf/Leaf_alpha.jpg
+
+newmtl wood
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd D:/blender/VR_with_Frence/Scene_1/Texture/House/wood_BaseColor_1001.png
+map_Ns D:/blender/VR_with_Frence/Scene_1/Texture/House/wood_Roughness_1001.png
+map_Bump -bm 1.000000 D:/blender/VR_with_Frence/Scene_1/Texture/House/wood_Normal_1001.png
